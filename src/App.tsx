@@ -87,14 +87,14 @@ export default function App() {
       <motion.header 
         initial={{ opacity: 0, y: -20 }}
         animate={{ opacity: 1, y: 0 }}
-        className="glass-panel z-50 flex items-center justify-between py-4 px-8 border-white/5 h-20 shrink-0 shadow-2xl"
+        className="glass-panel z-50 flex items-center justify-between py-3 px-4 md:px-8 border-white/5 h-20 shrink-0 shadow-2xl"
       >
         <div className="flex items-center gap-4">
           <div className="p-2 bg-terminal-cyan/10 rounded-lg border border-terminal-cyan/20 ring-4 ring-terminal-cyan/5">
             <ShieldCheck className="w-6 h-6 text-terminal-cyan" />
           </div>
           <div className="flex flex-col">
-            <span className="hacker-font font-bold text-terminal-cyan text-2xl tracking-widest glow-text-cyan">
+            <span className="hacker-font font-bold text-terminal-cyan text-lg md:text-2xl tracking-widest glow-text-cyan">
               AXE_GUARD_SOC_CORE
             </span>
             <span className="text-[9px] uppercase tracking-[0.3em] text-tui-text-secondary font-bold flex items-center gap-2">
